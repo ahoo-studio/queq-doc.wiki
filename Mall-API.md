@@ -203,7 +203,7 @@
 ```
 
 ## 1.4 Mall Floor list by location
-GET /api/v1/mall/floor/byLocation
+GET /api/v2/mall/floor/byLocation
 ### Url parameters:
 | Field | Description | Optional | Default | Auth
 | --- | -------------|---|---| --- |
@@ -217,8 +217,8 @@ GET /api/v1/mall/floor/byLocation
 ```json
 {
     "data": {
-        "malls": [
-    {
+        "mallFloors": [
+           {
             "_id": "5bc06b96794a206482e349a5",
             "created_at": "2018-10-08T11:01:46Z",
             "mall": {
