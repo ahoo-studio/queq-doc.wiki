@@ -3,7 +3,7 @@
 ***
 
 * [x] [0. Authentication](https://github.com/ahoo-studio/inmall-doc/wiki/Authen-API)
-* [x] [1. Player](https://github.com/ahoo-studio/inmall-api/wiki/Player-API) (**Delete player not yet implement.**)
+* [x] [1. Player]()
 * [x] [2. Costume]()
 * [x] [3. TeamPlayer]()
 * [x] [4. Sticker]()
