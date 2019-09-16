@@ -1,6 +1,6 @@
 # 0. Authentication API.
 
-## [x] 0.1 Register or login 
+## [x] 0.1 Register or login Ip
     POST T /api/v2/auth/registerOrLogin/ip
 ### Form data:
 | Field | Description | Optional |
