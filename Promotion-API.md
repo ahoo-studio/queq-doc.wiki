@@ -11,8 +11,8 @@
 ###### Returns:
 ```json
 {
+   "isSuccess": true,
     "data": {
-         "isSuccess": true,
          "promotion": [
                {
                 "_id": "5c4ed9fa4ffb940f167a1416",
