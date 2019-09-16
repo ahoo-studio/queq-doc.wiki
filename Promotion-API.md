@@ -298,6 +298,7 @@ GET /api/v2/promotion/byLocation
 ### Returns:
 ```json
 {
+   "isSuccess": true,
     "data": {
         "promotion": [
            {
@@ -434,7 +435,6 @@ GET /api/v2/promotion/byLocation
             "next": "",
             "previous": ""
         }
-    },
-    "isSuccess": true
-}
+    }
+ }
 ```
