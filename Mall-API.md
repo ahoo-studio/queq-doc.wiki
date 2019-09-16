@@ -191,6 +191,13 @@
             "mapIndoorFloorKey": "Gaysorn Village, Floor 3",
             "updated_at": "2018-11-15T09:32:10Z"
         }
-]
+      ], 
+      "pageIndex": -1,
+      "pageLimit": -1,
+      "pages": 1,
+      "paging": {
+           "next": "",
+           "previous": ""
+      }
 }
 ```
