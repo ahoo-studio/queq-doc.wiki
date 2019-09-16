@@ -201,3 +201,92 @@
       }
 }
 ```
+
+## 1.4 Mall Floor list by location
+GET /api/v1/mall/floor/byLocation
+### Url parameters:
+| Field | Description | Optional | Default | Auth
+| --- | -------------|---|---| --- |
+| page |Current page of Malls list|Yes | 0 | Yes
+| limit |Maximum page of Malls list|Yes | 10 | Yes
+|lat|lattiude|No|No||
+|long|longitude|No|No||
+|min|minDistance|yes|No||
+|max|maxDistance|yes|No||
+### Returns:
+```json
+{
+    "data": {
+        "malls": [
+    {
+            "_id": "5bc06b96794a206482e349a5",
+            "created_at": "2018-10-08T11:01:46Z",
+            "mall": {
+                "_id": "5bcf5fb7fe135920500046f2",
+                "created_at": "2018-10-23T17:51:51Z",
+                "filenameLogo1": "5c25dad371f53.png",
+                "filenameLogo2": "5c25dad37236a.png",
+                "indoorDistanceFromInterest": 200,
+                "indoorStartFloor": 0,
+                "isActive": true,
+                "isFixedBugFloor": false,
+                "isSponser": true,
+                "location": {
+                    "coordinates": [
+                        100.54075285792,
+                        13.745195191261
+                    ],
+                    "type": "Point"
+                },
+                "mallAddress": {
+                    "chi1": "เกษรวิลเลจ แขวงลุมพินี เขตปทุมวัน กรุงเทพมหานคร 10330",
+                    "chi2": "เกษรวิลเลจ แขวงลุมพินี เขตปทุมวัน กรุงเทพมหานคร 10330",
+                    "eng": "เกษรวิลเลจ แขวงลุมพินี เขตปทุมวัน กรุงเทพมหานคร 10330",
+                    "thai": "เกษรวิลเลจ แขวงลุมพินี เขตปทุมวัน กรุงเทพมหานคร 10330"
+                },
+                "mallDetail": {
+                    "chi1": "Gaysorn Village",
+                    "chi2": "Gaysorn Village",
+                    "eng": "",
+                    "thai": "เกษรวิลเลจ"
+                },
+                "mallName": {
+                    "chi1": "Gaysorn Village",
+                    "chi2": "Gaysorn Village",
+                    "eng": "Gaysorn Village",
+                    "thai": "เกษรวิลเลจ"
+                },
+                "mapIndoorId": "EIM-0a656478-3d18-40a3-bfda-8eaacc0d9e55",
+                "mapOutdoorId": "GaysornVillage",
+                "order": 9,
+                "updated_at": "2019-05-29T05:15:35Z"
+            },
+            "mallFloorDetail": {
+                "chi1": "Gaysorn Village, Floor 3",
+                "chi2": "Gaysorn Village, Floor 3",
+                "eng": "Gaysorn Village, Floor 3",
+                "thai": "ศูนย์การค้าเกษร ชั้น 3"
+            },
+            "mallFloorName": {
+                "chi1": "Gaysorn Village, Floor 3",
+                "chi2": "Gaysorn Village, Floor 3",
+                "eng": "Gaysorn Village, Floor 3",
+                "thai": "ศูนย์การค้าเกษร ชั้น 3"
+            },
+            "mallId": "5bcf5fb7fe135920500046f2",
+            "mapIndoorFloorData": "5",
+            "mapIndoorFloorKey": "Gaysorn Village, Floor 3",
+            "updated_at": "2018-11-15T09:32:10Z"
+        }
+        ],
+        "pageIndex": -1,
+        "pageLimit": -1,
+        "pages": 1,
+        "paging": {
+            "next": "",
+            "previous": ""
+        }
+    },
+    "isSuccess": true
+}
+```
