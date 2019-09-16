@@ -12,6 +12,7 @@
 ```json
 {
     "data": {
+         "isSuccess": true,
          "promotion": [
                {
                 "_id": "5c4ed9fa4ffb940f167a1416",
@@ -153,6 +154,7 @@
 ###### Returns:
 ```json
 {
+    "isSuccess": true,
     "data": {
                 "_id": "5c4ed9fa4ffb940f167a1416",
                 "created_at": "2019-01-28T10:31:22Z",
@@ -298,7 +300,7 @@ GET /api/v2/promotion/byLocation
 {
     "data": {
         "promotion": [
-   {
+           {
                 "_id": "5c4ed9fa4ffb940f167a1416",
                 "created_at": "2019-01-28T10:31:22Z",
                 "filenameImage1": "5c5a60b8ab78f.png",
