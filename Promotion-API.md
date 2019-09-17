@@ -1,7 +1,7 @@
 # 2.Promotion API
 
 ## [x] 2.1 Get data Promotion list
-   GET /api/v2/Promotion/
+   GET /api/v2/promotion/list
 ###### Query parameters:
 | Field | Description | Optional | Default | Auth
 | --- | -------------|---|---|---|
@@ -147,7 +147,7 @@
 
 
 ## [x] 2.2 Get data Promotion detail
-   GET /api/v2/Promotion/{id:string}
+   GET /api/v2/promotion/{id:string}
 ###### Query parameters:
 | Field | Description | Optional | Default | Auth
 | --- | -------------|---|---|---|
@@ -291,10 +291,9 @@ GET /api/v2/promotion/byLocation
 | --- | -------------|---|---| --- |
 | page |Current page of Malls list|Yes | 0 | Yes
 | limit |Maximum page of Malls list|Yes | 10 | Yes
-|lat|lattiude|No|No||
+|lat|latiude|No|No||
 |long|longitude|No|No||
-|min|minDistance|yes|No||
-|max|maxDistance|yes|No||
+|floorIndex|floorIndex|No|No||
 ### Returns:
 ```json
 {
