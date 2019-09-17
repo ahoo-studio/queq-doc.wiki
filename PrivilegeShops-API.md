@@ -91,13 +91,11 @@ GET /api/v2/privilegeShops/byLocation
 ### Url parameters:
 | Field | Description | Optional | Default | Auth
 | --- | -------------|---|---| --- |
-| page |Current page of Malls list|Yes | 0 | Yes
-| limit |Maximum page of Malls list|Yes | 10 | Yes
+|page |Current page of Malls list|Yes | 0 | Yes
+|limit |Maximum page of Malls list|Yes | 10 | Yes
 |lat|lattiude|No|No||
 |long|longitude|No|No||
-|min|minDistance|yes|No||
-|max|maxDistance|yes|No||
-
+|floorIndex|floorIndex|yes|No||
 ### Returns:
 ```json
 {
