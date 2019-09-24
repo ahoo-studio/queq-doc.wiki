@@ -20,7 +20,7 @@ Just review `conf.json` file to make sure your `Env` configuration is `productio
 ### API spec
 Please review `InMallGame API v(x.x.x).md`  
 ### OR review at
-* https://github.com/ahoo-studio/inmall-api/wiki/InMall-API-Specification
+* https://github.com/ahoo-studio/inmall-doc/wiki
 
 ### Postman Doc
 * https://documenter.getpostman.com/view/448442/RWEnkatQ
