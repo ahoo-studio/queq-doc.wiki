@@ -1,7 +1,7 @@
 # 1. Mall
 
 ## [x] 1.1 Get malls list
-    GET /api/v2/mall/list?page=0&limit=10
+    GET /api/v2/mall/list
 ### Query parameters:
 | Field | Description | Optional | Default | Auth
 | --- | -------------|---|---| --- |
