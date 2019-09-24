@@ -4,4 +4,4 @@
 
 * [x] [1. Mall](https://github.com/ahoo-studio/inmall-doc/wiki/Mall-API)
 * [x] [2. Promotion](https://github.com/ahoo-studio/inmall-doc/wiki/Promotion-API)
-* [x] [3. PrivilegeShops](https://github.com/ahoo-studio/inmall-doc/wikiPrivilegeShops-API)
+* [x] [3. PrivilegeShops](https://github.com/ahoo-studio/inmall-doc/wiki/PrivilegeShops-API)
