@@ -108,3 +108,30 @@
         }
      }
 }
+```
+
+## [X] 6.3 Get coupon 
+    GET /api/v2/coupon/getCoupon
+### Query parameters:
+| Field | Description | Optional |Default
+| --- | -------------|---|---|
+|id |Id Item|No||
+|uniqueId|uniqueId|Yes||
+### Returns:
+```javascript
+{
+    "data": {
+        "couponPlayer": {
+            "_id": "5daea7a763998b3a70cbc424",
+            "couponDatetime1": "2019-10-22T06:54:32.045Z",
+            "couponGiftId": "9999",
+            "couponPassword": "XOHO",
+            "createAt": "2019-10-22T06:54:32.045Z",
+            "isActive": true,
+            "itemId": "5bebbf8df9cec50850001e54",
+            "uniqueId": "adcd"
+        }
+    },
+    "isSuccess": true
+}
+```
