@@ -92,13 +92,19 @@
                     "thai": ""
                 },
                 "itemAssertImageSlot1": "5c5d4117529e6.png",
-                "itemAssertImageSlot2": "",
-            
+                "itemAssertImageSlot2": "",   
                 "nameReport": "French fries",
-                "subTab": [
-                    "Hunger"
-                ],
                 "expireDate": "2019-06-26T07:36:30Z"
          }
+         "couponPlayer": {
+            "_id": "5daea7a763998b3a70cbc424",
+            "couponDatetime1": "2019-10-22T06:54:32.045Z",
+            "couponGiftId": "9999",
+            "couponPassword": "XOHO",
+            "createAt": "2019-10-22T06:54:32.045Z",
+            "isActive": true,
+            "itemId": "5bebbf8df9cec50850001e54",
+            "uniqueId": "adcd"
+        }
      }
 }
