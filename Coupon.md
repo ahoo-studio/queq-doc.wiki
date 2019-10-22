@@ -111,8 +111,8 @@
 ```
 
 ## [X] 6.3 Get coupon 
-    GET /api/v2/coupon/getCoupon
-### Query parameters:
+    Body /api/v2/coupon/getCoupon
+### Body parameters:
 | Field | Description | Optional |Default
 | --- | -------------|---|---|
 |id |Id Item|No||
