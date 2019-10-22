@@ -1,0 +1,62 @@
+# 6. Coupon
+## [X] 6.1 Get default item
+    GET /api/v2/coupon/list
+### Query parameters:
+| Field | Description | Optional |Default
+| --- | -------------|---|---|
+|lat |latitude|Yes|true|
+|long |longitude|Yes|true|
+|distance|distance|Yes|true|
+|indoorKey|mapIndoorFloorKey|Yes||
+|mallId|mall Id|Yes||
+|partnerType|Partner Type|Yes||
+|isHighlight |-------------|Yes|true|
+|page|page|Yes|0|
+|limit|limit|Yes|10|
+### Returns:
+```javascript
+{
+    "data": {
+        "items": [
+            {
+                "_id": "5bf51b1c9dc6d624f7398182",
+                "itemName": {
+                    "chi1": "French fries",
+                    "chi2": "French fries",
+                    "eng": "French fries",
+                    "thai": "เฟรนช์ฟรายส์"
+                },
+                "itemDetail": {
+                    "chi1": "french fries",
+                    "chi2": "french fries",
+                    "eng": "french fries",
+                    "thai": "เฟรนช์ฟรายส์"
+                },
+                "itemStoreDetail": {
+                    "chi1": "",
+                    "chi2": "",
+                    "eng": "",
+                    "thai": ""
+                },
+                "itemAssertImageSlot1": "5c5d4117529e6.png",
+                "itemAssertImageSlot2": "",
+            
+                "nameReport": "French fries",
+                "subTab": [
+                    "Hunger"
+                ],
+                "expireDate": "2019-06-26T07:36:30Z"
+            }
+        ],
+        "pageIndex": 0,
+        "pageLimit": 10,
+        "pages": 1,
+        "paging": {
+            "next": "",
+            "previous": ""
+        }
+    },
+    "isSuccess": true
+}
+```
+
