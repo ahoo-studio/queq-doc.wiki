@@ -135,3 +135,31 @@
     "isSuccess": true
 }
 ```
+
+
+
+## [X] 6.4 Get coupon 
+    POST api/v2/coupon/reedeem
+### Body parameters:
+| Field | Description | Optional |Default
+| --- | -------------|---|---|
+|id |Id Item Player|No||
+### Returns:
+```javascript
+{
+    "data": {
+        "couponPlayer": {
+            "_id": "5daea7a763998b3a70cbc424",
+            "couponDatetime1": "2019-10-22T06:54:32.045Z",
+            "couponDatetime2": "2019-10-22T11:14:42.383Z",
+            "couponGiftId": "9999",
+            "couponPassword": "XOHO",
+            "createAt": "2019-10-22T06:54:32.045Z",
+            "isActive": true,
+            "itemId": "5bebbf8df9cec50850001e54",
+            "uniqueId": "adcd"
+        }
+    },
+    "isSuccess": true
+}
+```
