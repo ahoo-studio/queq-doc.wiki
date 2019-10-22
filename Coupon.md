@@ -163,3 +163,49 @@
     "isSuccess": true
 }
 ```
+
+## [X] 6.5 Get Coupon Player
+    GET api/v2/couponPlayer/list
+### Query parameters:
+| Field | Description | Optional |Default
+| --- | -------------|---|---|
+|uniqueId|uniqueId|Yes||
+|page|page|Yes|0|
+|limit|limit|Yes|10|
+### Returns:
+```javascript
+{
+    "data": {
+        "couponPlayer": [
+            {
+                "_id": "5dae98a263998b0d8c1f794d",
+                "couponDatetime1": "2019-10-22T05:50:26.205Z",
+                "couponGiftId": "9101112",
+                "couponPassword": "BLACKCANYON",
+                "createAt": "2019-10-22T05:50:26.205Z",
+                "isActive": true,
+                "itemId": "5da55a3bf9cec517e4000e3e",
+                "uniqueId": "adcd"
+            },
+            {
+                "_id": "5daea35863998b3a70cbc422",
+                "couponDatetime1": "2019-10-22T06:36:08.332Z",
+                "couponGiftId": "hello",
+                "couponPassword": "CafeAmazon",
+                "createAt": "2019-10-22T06:36:08.332Z",
+                "isActive": true,
+                "itemId": "5bebc06ff9cec50850001e56",
+                "uniqueId": "adcd"
+            }
+        ],
+        "pageIndex": -1,
+        "pageLimit": -1,
+        "pages": 1,
+        "paging": {
+            "next": "",
+            "previous": ""
+        }
+    },
+    "isSuccess": true
+}
+```
