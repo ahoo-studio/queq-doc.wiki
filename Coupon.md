@@ -209,3 +209,29 @@
     "isSuccess": true
 }
 ```
+
+
+## [X] 6.5 Get Coupon Player
+    GET api/v2/couponPlayer/detail
+### Query parameters:
+| Field | Description | Optional |Default
+| --- | -------------|---|---|
+|id|Coupon Player Id |Yes||
+### Returns:
+```javascript
+{
+    "data": {
+        "couponPlayer": {
+            "_id": "5daea63c63998b3a70cbc423",
+            "couponDatetime1": "2019-10-22T06:48:28.886Z",
+            "couponGiftId": "9999",
+            "couponPassword": "LineVillage",
+            "createAt": "2019-10-22T06:48:28.886Z",
+            "isActive": true,
+            "itemId": "5bd94f59f9cec50730004696",
+            "uniqueId": "adcd"
+        }
+    },
+    "isSuccess": true
+}
+```
