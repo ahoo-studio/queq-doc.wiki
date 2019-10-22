@@ -1,5 +1,5 @@
 # 6. Coupon
-## [X] 6.1 Get default item
+## [X] 6.1 Get coupon
     GET /api/v2/coupon/list
 ### Query parameters:
 | Field | Description | Optional |Default
@@ -17,7 +17,7 @@
 ```javascript
 {
     "data": {
-        "items": [
+        "coupon": [
             {
                 "_id": "5bf51b1c9dc6d624f7398182",
                 "itemName": {
@@ -60,3 +60,45 @@
 }
 ```
 
+## [X] 6.2 Get coupon detail
+    GET /api/v2/coupon/detail
+### Query parameters:
+| Field | Description | Optional |Default
+| --- | -------------|---|---|
+|id |Id Item|No||
+|uniqueId|uniqueId|Yes||
+### Returns:
+```javascript
+{
+    "data": {
+        "coupon":{
+                 "_id": "5bf51b1c9dc6d624f7398182",
+                "itemName": {
+                    "chi1": "French fries",
+                    "chi2": "French fries",
+                    "eng": "French fries",
+                    "thai": "เฟรนช์ฟรายส์"
+                },
+                "itemDetail": {
+                    "chi1": "french fries",
+                    "chi2": "french fries",
+                    "eng": "french fries",
+                    "thai": "เฟรนช์ฟรายส์"
+                },
+                "itemStoreDetail": {
+                    "chi1": "",
+                    "chi2": "",
+                    "eng": "",
+                    "thai": ""
+                },
+                "itemAssertImageSlot1": "5c5d4117529e6.png",
+                "itemAssertImageSlot2": "",
+            
+                "nameReport": "French fries",
+                "subTab": [
+                    "Hunger"
+                ],
+                "expireDate": "2019-06-26T07:36:30Z"
+         }
+     }
+}
