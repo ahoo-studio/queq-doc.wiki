@@ -111,7 +111,7 @@
 ```
 
 ## [X] 6.3 Get coupon 
-    Body /api/v2/coupon/getCoupon
+    POST api/v2/coupon/getCoupon
 ### Body parameters:
 | Field | Description | Optional |Default
 | --- | -------------|---|---|
