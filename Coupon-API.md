@@ -241,3 +241,11 @@
 ### Query parameters:
 | Field | Description | Optional |Default
 | --- | -------------|---|---|
+
+### Returns:
+```javascript
+{
+    "data": null,
+    "isSuccess": true
+}
+```
