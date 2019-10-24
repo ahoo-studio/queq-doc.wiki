@@ -10,7 +10,7 @@
 |indoorKey|mapIndoorFloorKey|Yes||
 |mallId|mall Id|Yes||
 |partnerType|Partner Type|Yes||
-|isHighlight |-------------|Yes|true|
+|isHighlight |isHighlight|Yes|true|
 |page|page|Yes|0|
 |limit|limit|Yes|10|
 ### Returns:
@@ -210,7 +210,6 @@
 }
 ```
 
-
 ## [X] 6.5 Get Coupon Player
     GET api/v2/couponPlayer/detail
 ### Query parameters:
@@ -235,3 +234,10 @@
     "isSuccess": true
 }
 ```
+
+
+## [X] 6.6 Get Coupon Player
+    GET api/v2/couponPlayer/delete
+### Query parameters:
+| Field | Description | Optional |Default
+| --- | -------------|---|---|
