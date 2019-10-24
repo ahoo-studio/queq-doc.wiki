@@ -116,7 +116,7 @@
 | Field | Description | Optional |Default
 | --- | -------------|---|---|
 |id |Id Item|No||
-|uniqueId|uniqueId|Yes||
+|uniqueId|uniqueId|No||
 ### Returns:
 ```javascript
 {
