@@ -1,6 +1,6 @@
 # 3.PrivilegeShops
 ## [x] 3.1 PrivilegeShops List
-GET /api/v2/privilegeShops/list
+GET /api/v1/privilegeShops/list
 
 ### Query parameters:
 | Field | Description | Optional |Default
@@ -52,7 +52,7 @@ GET /api/v2/privilegeShops/list
 ```
 
 ## [x] 3.2 PrivilegeShops detail
-GET /api/v2/privilegeShops/{id:string}
+GET /api/v1/privilegeShops/{id:string}
 
 ### Returns:
 ```json
@@ -87,7 +87,7 @@ GET /api/v2/privilegeShops/{id:string}
 }
 ```
 ## [x] 3.3 PrivilegeShops by Location
-GET /api/v2/privilegeShops/byLocation
+GET /api/v1/privilegeShops/byLocation
 ### Url parameters:
 | Field | Description | Optional | Default | Auth
 | --- | -------------|---|---| --- |
