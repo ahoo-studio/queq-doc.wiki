@@ -1,6 +1,6 @@
 # 5. Items
 ## [X] 5.1 Get default item
-    GET /api/v2/itemDefault/list
+    GET /api/v1/itemDefault/list
 ### Query parameters:
 | Field | Description | Optional |Default
 | --- | -------------|---|---|
@@ -110,7 +110,7 @@
 
 
 ## [X] 5.2 Get default item Detail
-    GET /api/v2/itemDefault/{itemId:string}
+    GET /api/v1/itemDefault/{itemId:string}
 ### Returns:
 ```javascript
 {
