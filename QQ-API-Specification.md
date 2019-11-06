@@ -8,3 +8,4 @@
 * [x] [4. Shops](https://github.com/ahoo-studio/inmall-doc/wiki/Shops-API)
 * [x] [5. Items](https://github.com/ahoo-studio/inmall-doc/wiki/Items-API)
 * [x] [6. Coupon](https://github.com/ahoo-studio/inmall-doc/wiki/Coupon-API)
+* [x] [7. Coupon Diamons](https://github.com/ahoo-studio/inmall-doc/wiki/Coupon-Diamond-API)
