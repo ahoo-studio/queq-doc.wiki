@@ -1,6 +1,6 @@
 # 7. Coupon Diamond
 ## [X] 7.1 Check Coupon Diamond
-    GET /api/v1/couponDiamond/check
+    POST /api/v1/couponDiamond/check
 ### Form data:
 | Field | Description | Optional |Default
 | --- | -------------|---|---|
@@ -11,6 +11,22 @@
 {
     "data": {
         "isExists": false
+    },
+    "isSuccess": true
+}
+```
+## [X] 7.2 Check Coupon Diamond
+    POST /api/v1/couponDiamond/add
+### Form data:
+| Field | Description | Optional |Default
+| --- | -------------|---|---|
+|playerId|playerId|No||
+|itemId|itemId|No||
+### Returns:
+```javascript
+{
+    "data": {
+        "diamondInclude": 1
     },
     "isSuccess": true
 }
