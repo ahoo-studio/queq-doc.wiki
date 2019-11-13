@@ -12,7 +12,7 @@
 {
     "data": {
         "malls": [
-             {
+{
                 "_id": "5bcfe5c5f9cec52a70002e32",
                 "created_at": "2018-10-23T17:51:51Z",
                 "filenameLogo1": "5c25dab007cad.png",
@@ -41,6 +41,108 @@
                     "eng": "",
                     "thai": "เกษรทาวเวอร์"
                 },
+                "mallFloors": [
+                    {
+                        "_id": "5bc06ba5794a206482e349a7",
+                        "created_at": "2018-10-08T11:01:46Z",
+                        "mallFloorDetail": {
+                            "chi1": "Gaysorn tower, Floor LB",
+                            "chi2": "Gaysorn tower, Floor LB",
+                            "eng": "Gaysorn tower, Floor LB",
+                            "thai": "Gaysorn tower, Floor LB"
+                        },
+                        "mallFloorName": {
+                            "chi1": "Gaysorn tower, Floor LB",
+                            "chi2": "Gaysorn tower, Floor LB",
+                            "eng": "Gaysorn tower, Floor LB",
+                            "thai": "Gaysorn tower, Floor LB"
+                        },
+                        "mallId": "5bcfe5c5f9cec52a70002e32",
+                        "mapIndoorFloorData": "1",
+                        "mapIndoorFloorKey": "Gaysorn tower, Floor LB",
+                        "updated_at": "2019-08-07T06:13:04Z"
+                    },
+                    {
+                        "_id": "5bc06ba2794a206482e349a6",
+                        "created_at": "2018-10-08T11:01:46Z",
+                        "mallFloorDetail": {
+                            "chi1": "Gaysorn tower, Floor B",
+                            "chi2": "Gaysorn tower, Floor B",
+                            "eng": "Gaysorn tower, Floor G",
+                            "thai": "Gaysorn tower, Floor G"
+                        },
+                        "mallFloorName": {
+                            "chi1": "Gaysorn tower, Floor B",
+                            "chi2": "Gaysorn tower, Floor B",
+                            "eng": "Gaysorn tower, Floor G",
+                            "thai": "Gaysorn tower, Floor B"
+                        },
+                        "mallId": "5bcfe5c5f9cec52a70002e32",
+                        "mapIndoorFloorData": "2",
+                        "mapIndoorFloorKey": "Gaysorn tower, Floor G",
+                        "updated_at": "2019-02-11T08:00:12Z"
+                    },
+                    {
+                        "_id": "5bc06ba6794a206482e349a8",
+                        "created_at": "2018-10-08T11:01:46Z",
+                        "mallFloorDetail": {
+                            "chi1": "Gaysorn tower, Floor 1",
+                            "chi2": "Gaysorn tower, Floor 1",
+                            "eng": "Gaysorn tower, Floor 1",
+                            "thai": "Gaysorn tower, Floor 1"
+                        },
+                        "mallFloorName": {
+                            "chi1": "Gaysorn tower, Floor 1",
+                            "chi2": "Gaysorn tower, Floor 1",
+                            "eng": "Gaysorn tower, Floor 1",
+                            "thai": "Gaysorn tower, Floor 1"
+                        },
+                        "mallId": "5bcfe5c5f9cec52a70002e32",
+                        "mapIndoorFloorData": "3",
+                        "mapIndoorFloorKey": "Gaysorn tower, Floor 1",
+                        "updated_at": "2018-11-02T06:14:02Z"
+                    },
+                    {
+                        "_id": "5bc06ba6794a206482e349a9",
+                        "created_at": "2018-10-08T11:01:46Z",
+                        "mallFloorDetail": {
+                            "chi1": "Gaysorn tower, Floor 2",
+                            "chi2": "Gaysorn tower, Floor 2",
+                            "eng": "Gaysorn tower, Floor 2",
+                            "thai": "Gaysorn tower, Floor 2"
+                        },
+                        "mallFloorName": {
+                            "chi1": "Gaysorn tower, Floor 2",
+                            "chi2": "Gaysorn tower, Floor 2",
+                            "eng": "Gaysorn tower, Floor 2",
+                            "thai": "Gaysorn tower, Floor 2"
+                        },
+                        "mallId": "5bcfe5c5f9cec52a70002e32",
+                        "mapIndoorFloorData": "4",
+                        "mapIndoorFloorKey": "Gaysorn tower, Floor 2",
+                        "updated_at": "2018-10-08T11:03:12Z"
+                    },
+                    {
+                        "_id": "5bc06bb0794a206482e349aa",
+                        "created_at": "2018-10-08T11:01:46Z",
+                        "mallFloorDetail": {
+                            "chi1": "Gaysorn tower, Floor 3",
+                            "chi2": "Gaysorn tower, Floor 3",
+                            "eng": "Gaysorn tower, Floor 3",
+                            "thai": "Gaysorn tower, Floor 3"
+                        },
+                        "mallFloorName": {
+                            "chi1": "Gaysorn tower, Floor 3",
+                            "chi2": "Gaysorn tower, Floor 3",
+                            "eng": "Gaysorn tower, Floor 3",
+                            "thai": "Gaysorn tower, Floor 3"
+                        },
+                        "mallId": "5bcfe5c5f9cec52a70002e32",
+                        "mapIndoorFloorData": "5",
+                        "mapIndoorFloorKey": "Gaysorn tower, Floor 3",
+                        "updated_at": "2019-10-08T04:29:07Z"
+                    }
+                ],
                 "mallName": {
                     "chi1": "Gaysorn Tower",
                     "chi2": "Gaysorn Tower",
