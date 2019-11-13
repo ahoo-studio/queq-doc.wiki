@@ -19,37 +19,68 @@
     "data": {
         "coupon": [
             {
-                "_id": "5bf51b1c9dc6d624f7398182",
-                "itemName": {
-                    "chi1": "French fries",
-                    "chi2": "French fries",
-                    "eng": "French fries",
-                    "thai": "เฟรนช์ฟรายส์"
-                },
+                "_id": "5d19f0224ffb94b97007dba3",
+                "diamondInclude": 0,
+                "expireDate": "2019-10-21T00:00:00Z",
+                "isOutOfStock": false,
+                "isReachDateTime": false,
+                "itemAssertImageSlot1": "5d1f2472b5106.jpg",
+                "itemAssertImageSlot2": "5d1c8cd8e254c.png",
                 "itemDetail": {
-                    "chi1": "french fries",
-                    "chi2": "french fries",
-                    "eng": "french fries",
-                    "thai": "เฟรนช์ฟรายส์"
-                },
-                "itemStoreDetail": {
                     "chi1": "",
                     "chi2": "",
-                    "eng": "",
-                    "thai": ""
+                    "eng": "Congratulations. You get a discount of 20 baht.\r\nPlease click on the picture to get the privilege immediately.\r\n\r\nTerms of use of coupons\r\n1. 20 baht discount for buying regular price drinks\r\n2. One coupon per 1 Person\r\n3. Please give coupons to employees before ordering\r\n4. Only available at branches participating in the Black Canyon 4 branches\r\nMBK Center, 7th Floor / Platinum Fashion Mall, 3rd Floor / Novotel Bangkok Platinum, 5th Floor / BTS National Stadium\r\n5. Cannot be used in conjunction with other promotions or discount cards\r\n6. Coupon valid until 31 October 2019 (limited for 800 privileges)",
+                    "thai": "ยินดีด้วย คุณได้รับสิทธิ์ ส่วนลด 20 บาท \r\nกรุณาคลิกที่รูปเพื่อรับสิทธิ์ทันที\r\n\r\nเงื่อนไขการใช้คูปอง\r\n1.ส่วนลด 20 บาท สำหรับซื้อเครื่องดื่มราคาปกติ \r\n2.คูปอง 1 ใบ ต่อ 1 ที่ \r\n3.โปรดมอบคูปองให้พนักงานก่อนสั่ง \r\n4.ใช้ได้เฉพาะสาขาที่ร่วมรายการ ได้แก่ Black Canyon สาขา มาบุญครอง ชั้น7 / แพลทตินัมแฟชั่นมอลล์ชั้น 3 และ ชั้น 5 / BTS สนามกีฬาแห่งชาติ \r\n5.ไม่สามารถใช้ร่วมกับรายการส่งเสริมการขายหรือบัตรส่วนลดอื่นๆ ได้\r\n6.ระยะเวลาใช้สิทธิ์ 6 ก.ค. 62 - 31 ต.ค. 62 จำกัด 800 สิทธิ์ (หรือจนกว่าสิทธิ์จะหมด)"
                 },
-                "itemAssertImageSlot1": "5c5d4117529e6.png",
-                "itemAssertImageSlot2": "",
-            
-                "nameReport": "French fries",
-                "subTab": [
-                    "Hunger"
-                ],
-                "expireDate": "2019-06-26T07:36:30Z"
+                "itemName": {
+                    "chi1": "",
+                    "chi2": "",
+                    "eng": "20 Baht Discount for Drinks in BLACK CANYON store.",
+                    "thai": "ส่วนลด 20 บาท เมนูเครื่องดื่ม BLACK CANYON"
+                },
+                "nameReport": "ส่วนลด 20 บาท เมนูเครื่องดื่ม BLACK CANYON",
+                "shop": {
+                    "shopName": {
+                        "chi1": "TANKstore",
+                        "chi2": "TANKstore",
+                        "eng": "TANKstore",
+                        "thai": "TANKstore (แท้งค์ สโตร์)"
+                    }
+                }
+            },
+            {
+                "_id": "5d5d0ef14ffb94a1b22f8322",
+                "diamondInclude": 0,
+                "expireDate": "2019-12-31T00:00:00Z",
+                "isOutOfStock": false,
+                "isReachDateTime": true,
+                "itemAssertImageSlot1": "5d5d0ef19d17f.png",
+                "itemAssertImageSlot2": "5d5d0ef1c0a67.jpg",
+                "itemDetail": {
+                    "chi1": "Terms of use of coupons\r\n1. Please use this coupon to employees before ordering food\r\n2. Discount 20% for regular food price\r\n3. E-voucher is used for 1 ordering / bill (cannot separate the bill)\r\n4. Only available at participating branches at MBK Center, Central World, Fashion Island, Cosmo Bazaar, Terminal 21 Pattaya and Century The Movie Plaza Sukhumvit\r\n5. Cannot be used in conjunction with other promotions or discount cards\r\n6. XOHO reserves the right to change without announcement\r\n7. Coupon valid until 31 December 2019",
+                    "chi2": "Terms of use of coupons\r\n1. Please use this coupon to employees before ordering food\r\n2. Discount 20% for regular food price\r\n3. E-voucher is used for 1 ordering / bill (cannot separate the bill)\r\n4. Only available at participating branches at MBK Center, Central World, Fashion Island, Cosmo Bazaar, Terminal 21 Pattaya and Century The Movie Plaza Sukhumvit\r\n5. Cannot be used in conjunction with other promotions or discount cards\r\n6. XOHO reserves the right to change without announcement\r\n7. Coupon valid until 31 December 2019",
+                    "eng": "Terms of use of coupons\r\n1. Please use this coupon to employees before ordering food\r\n2. Discount 20% for regular food price\r\n3. E-voucher is used for 1 ordering / bill (cannot separate the bill)\r\n4. Only available at participating branches at MBK Center, Central World, Fashion Island, Cosmo Bazaar, Terminal 21 Pattaya and Century The Movie Plaza Sukhumvit\r\n5. Cannot be used in conjunction with other promotions or discount cards\r\n6. XOHO reserves the right to change without announcement\r\n7. Coupon valid until 31 December 2019",
+                    "thai": "เงื่อนไขการใช้คูปอง\r\n1. กรุณาแสดง E-Voucher นี้ก่อนรับประทานอาหาร\r\n2. E-Voucher นี้สามารถใช้แทนเป็นส่วนลดเฉพาะค่าอาหาร 20% \r\n3. E-Voucher   นี้สามารถใช้ได้สำหรับ 1 โต๊ะอาหาร/บิลเท่านั้น (ไม่สามารถแยกบิลได้)\r\n4. บัตรนี้สำหรับใช้ทานอาหารร้าน XOHO ที่สาขา MBK Center, Central World, Fashion Island, Cosmo Bazaar, Terminal 21 Pattaya และ เซ็นจูรี่ เดอะมูฟวี่ พลาซ่า สาขาสุขุมวิท \r\n5. E-Voucher นี้ไม่สามารถร่วมกับโปรโมชั่นอื่นๆ ได้\r\n6. ขอสงวนสิทธิ์ในการเปลี่ยนแปลงเงื่อนไขโดยไม่ต้องแจ้งให้ทราบล่วงหน้า\r\n7. ใช้ได้ถึง วันที่ 31 ธันวาคม 2562 เท่านั้น"
+                },
+                "itemName": {
+                    "chi1": "Discount 15% food price at XOHO",
+                    "chi2": "Discount 15% food price at XOHO",
+                    "eng": "Discount 20% food price at XOHO",
+                    "thai": "ส่วนลดค่าอาหาร 20% ที่ XOHO"
+                },
+                "nameReport": "ส่วนลดค่าอาหาร 20% ที่ XOHO",
+                "shop": {
+                    "shopName": {
+                        "chi1": "DoiTung",
+                        "chi2": "DoiTung",
+                        "eng": "DoiTung",
+                        "thai": "DoiTung"
+                    }
+                }
             }
         ],
-        "pageIndex": 0,
-        "pageLimit": 10,
+        "pageIndex": -1,
+        "pageLimit": -1,
         "pages": 1,
         "paging": {
             "next": "",
