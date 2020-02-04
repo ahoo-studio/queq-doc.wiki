@@ -206,7 +206,7 @@
 
 
 ## [X] 6.4 Get coupon 
-    POST api/v2/coupon/reedeem
+    POST api/v2/coupon/redeem
 ### Body parameters:
 | Field | Description | Optional |Default
 | --- | -------------|---|---|
