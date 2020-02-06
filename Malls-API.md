@@ -205,7 +205,7 @@
 ## [x] 1.2 Get mall Detail
     GET /api/v2/mall/{mallId : string}
 ### Description:
-    ดึงรายละเอียดของห้างนั้นโดยใช้ Malld
+    ดึงรายละเอียดของห้างนั้นโดยใช้ malld
 ### Url parameters:
 | Field | Description | Optional | Default | Auth
 | --- | -------------|---|---| --- |
@@ -359,7 +359,7 @@
     "isSuccess": true
 }
 ```
-### Data Dictionary Malls:
+### Data Dictionary Mallsa and Mall Floor:
     ข้อมูลแบบเดียวกับข้อ 1.1
 
 ## [x] 1.3 Get malls floor list
@@ -369,8 +369,8 @@
 ### Query parameters:
 | Field | Description | Optional | Default | Auth
 | --- | -------------|---|---| --- |
-| page |Current page of Malls list|Yes | 0 | Yes
-| limit |Maximum page of Malls list|Yes | 10 | Yes
+| page |หน้าปัจจุบัน|Yes | 0 | Yes
+| limit |จำนวนจำกัดต่อหน้า|Yes | 10 | Yes
 
 ### Returns:
 ```json
