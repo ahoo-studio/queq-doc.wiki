@@ -227,12 +227,12 @@
 ### Data Dictionary Coupon Player:
 | Field| Type | Description | Default| 
 | --- | --- | -------------|-------|
-| _id | ObjectId |id ของรายการห้างนั้น|Auto|
-| createAt | Datetime |วันที่บันทึกข้อมูล|Auto|
+| _id | ObjectId |id ของรายการห้างนั้น|Auto Create|
+| createAt | Datetime |วันที่บันทึกข้อมูล|Auto Create|
 | couponGiftId| string |ค่า couponGiftId ได้จากคีย์ใน itemDetailEffect||
 | couponPassword| string |ค่า couponPassword ได้จาก ค่าของ couponItem||
-| couponDatetime1| Datetime |วันที่ผู้ใช้สร้างคูปอง|Auto|
-| couponDatetime2| Datetime |วันที่ผู้ใช้ Redeem คูปอง|Auto|
+| couponDatetime1| Datetime |วันที่ผู้ใช้สร้างคูปอง|Auto Update|
+| couponDatetime2| Datetime |วันที่ผู้ใช้ Redeem คูปอง|Auto Update|
 | itemId| ObjectId |ไอเท็มที่ผู้ใช้เลือกมาสร้างคูปอง|Auto|
 | uniqueId| string |ค่า uniqueId ของผู้เล่น ||
 | isActive| Boolean |สถานะการใช้งาน||
