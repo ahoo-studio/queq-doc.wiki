@@ -268,16 +268,16 @@
 ## 2.3 Get Promotion list by location
 GET /api/v2/promotion/byLocation?lat={lat}&long={long}
 ### Description:
-    ดึงข้อมูลร้านโดยใช้พิกัดละติจูดลองจิจูด
+    ดึงข้อมูลโปรโมชั่นโดยใช้พิกัดละติจูดลองจิจูด
 ### Url parameters:
 | Field | Description | Optional | Default | Auth
 | --- | -------------|---|---| --- |
-| page |Current page of Malls list|Yes | 0 | Yes
-| limit |Maximum page of Malls list|Yes | 10 | Yes
-|lat|lattiude|No|No||
-|long|longitude|No|No||
-|min|minDistance|yes|No||
-|max|maxDistance|yes|No||
+| page |หน้าปัจจุบัน|Yes | 0 | Yes
+| limit |จำนวนแสดงผลต่อหน้า|Yes | 10 | Yes
+|lat|ค่าละติจูด|No|No||
+|long|ค่าลองจิจูด|No|No||
+|min|ระยะที่ไกล้ที่สุด|yes|No||
+|max|ระยะทางที่ไกลที่สุเ|yes|No||
 ### Returns:
 ```json
 {
