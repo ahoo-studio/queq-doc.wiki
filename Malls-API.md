@@ -201,7 +201,7 @@
 ### Data Dictionary Location:
 | Field| Type | Description | Default| 
 | --- | --- | -------------|-------|
-| coordinates| ค่า coordinates ค่าแรกเป็น Longitude และค่าสุดท้ายเป็น Lattitude ||
+| coordinates| ค่า coordinates ค่าแรกเป็น Longitude และค่าสุดท้ายเป็น Lattitude มี Type เป็น Point เสมอ ||
 ## [x] 1.2 Get mall Detail
     GET /api/v2/mall/{mallId : string}
 ### Description:
