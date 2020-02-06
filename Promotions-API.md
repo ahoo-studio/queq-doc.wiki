@@ -159,13 +159,13 @@
 | isActive| Boolean |สถานะการแสดงข้อมูล|false|
 | isReachDateTime| Boolean |ใช้คำณวนวันหมดอายุ ถ้าเป็นจริง ส่วนเป็น False ถือว่าไม่หมดอายุ เมื่อดึงข้อมูล|false|
 | location| Location |ข้อมูลพิกัดที่ตั้งของห้าง|false|
-| mainTypes| Object |ที่อยู่ของห้าง แบ่งเป็น 4 ภาษา|"mallAddress": {"eng":"","thai":"","chi1":"","chi2":""}|
-| newsActive| Array Object |ชั้นของห้างนั้น เรียงลำดับตาม mallFloors mapIndoorFloorData|"mallFloors":[]|
-| newsDetail| Object |ชื่อของห้าง แบ่งเป็น 4 ภาษา|"mallName": {"eng":"","thai":"","chi1":"","chi2":""}|
-| newsName| String |ค่า mapIndoorId||
-| newsType| String |ลำดับการแสดงข้อมูล||
-| order| String |ลำดับการแสดงข้อมูล||
-| shop| String |ลำดับการแสดงข้อมูล||
+| mainTypes| Oฺbject |ค่า mainTypes ||
+| newsActive|ฺBoolean |สถานะการแสดงข้อมูล|
+| newsDetail| Object | แบ่งเป็น 4 ภาษา|"newsDetail": {"eng":"","thai":"","chi1":"","chi2":""}|
+| newsName|  Object |ชื่อของห้าง แบ่งเป็น 4 ภาษา|"newsName": {"eng":"","thai":"","chi1":"","chi2":""}|
+| newsType| Object |ชนิดข่าว||
+| order| Int |ลำดับการแสดงข้อมูล||
+| shop|Object |รายละเอียดร้านค้า||
 | shopId| String |ลำดับการแสดงข้อมูล||
 | updated_at | Datetime |วันที่แก้ไขข้อมูล|Auto Update|
 | wildItemId| String |ลำดับการแสดงข้อมูล||
