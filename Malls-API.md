@@ -173,7 +173,7 @@
 | --- | --- | -------------|-------|
 | _id | ObjectId |id ของรายการห้างนั้น|Auto|
 | created_at | Datetime |วันที่บันทึกข้อมูล|Auto|
-| filenameLogo1 | String |รูปภาพของห้างรูปที่ 1 จากการอัพโหลด||
+| filenameLogo1 | String |รูปภาพของห้างรูปที่ 1 จากการอัพโหลด โดยดึง||
 | filenameLogo2 | String |รูปภาพของห้างรูปที่ 2 จากการอัพโหลด||
 | indoorDistanceFromInterest| Int |ระยะภายในใกล้ที่สุดจากความสนใจ||
 | indoorStartFloor| Int |ชั้นเริ่มต้นของห้าง|0|
@@ -203,7 +203,8 @@
 | Field| Type | Description | Default| 
 | --- | --- | -------------|-------|
 | coordinates| ค่า coordinates ค่าแรกเป็น Longitude และค่าสุดท้ายเป็น Lattitude ||
-
+### Path File Image
+    http://queq.inmall.asia/media/images/
 ## [x] 1.2 Get mall Detail
     GET /api/v2/mall/{mallId : string}
 ### Description:
