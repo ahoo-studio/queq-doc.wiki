@@ -1,6 +1,8 @@
 # 7. Coupon Diamond
 ## [X] 7.1 Check Coupon Diamond
     POST /api/v1/couponDiamond/check
+### Description:
+    ใช้เช็คข้อมูลว่า player มี Item นั้นหรือยัง
 ### Form data:
 | Field | Description | Optional |Default
 | --- | -------------|---|---|
