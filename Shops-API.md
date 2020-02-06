@@ -62,7 +62,7 @@
     "isSuccess": true
   }
 }
-
+```
 ### Data Dictionary Shop:
 | Field| Type | Description | Default| 
 | --- | --- | -------------|-------|
