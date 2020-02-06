@@ -1,5 +1,5 @@
-# 6. Coupon
-## [X] 6.1 Get coupon
+# 4. Coupon
+## [X] 4.1 Get coupon
     GET /api/v2/coupon/list
 ### Description:
     ดึงข้อมูลรายการคูปอง
@@ -114,11 +114,8 @@
 | --- | --- | -------------|-------|
 | shopName| Object |ชื่อของห้างนั้น |"shopName": {"eng":"","thai":"","chi1":"","chi2":""}|
 
-### Path File Image
-    http://queq.inmall.asia/media/images/
 
-
-## [X] 6.2 Get coupon detail
+## [X] 4.2 Get coupon detail
     GET /api/v2/coupon/detail?id={id}&uniqueId={uniqueId}
 ### Description:
     ดึงข้อมูลรายการคูปอง โดยใช้ id และ uniqueId 
@@ -242,15 +239,15 @@
 | uniqueId| string |ค่า uniqueId ของผู้เล่น ||
 | isActive| Boolean |สถานะการใช้งาน||
 
-## [X] 6.3 Get coupon 
+## [X] 4.3 Get coupon 
     POST api/v2/coupon/getCoupon
 ### Description:
     ใช้สร้างคูปองของผู้เล่น โดยใช้ id และ uniqueId 
 ### Body parameters:
 | Field | Description | Optional |Default
 | --- | -------------|---|---|
-|id |Id Item|No||
-|uniqueId|uniqueId|No||
+|id |Id Item |No||
+|uniqueId|uniqueId ของผู้ใช้|No||
 ### Returns:
 ```javascript
 {
@@ -270,10 +267,10 @@
 }
 ```
 ### Data Dictionary Coupon Player:
-     ข้อมูลแบบเดียวกับข้อ 6.2
+     ข้อมูลแบบเดียวกับข้อ 4.2
 
 
-## [X] 6.4 Get coupon 
+## [X] 4.4 Get coupon 
     POST api/v2/coupon/redeem
 ### Description:
     ใช้ Redeem คูปองของผู้เล่น โดยใช้ id ItemPlayer
@@ -305,7 +302,7 @@
      ข้อมูลแบบเดียวกับข้อ 6.2
 
 
-## [X] 6.5 Get Coupon Player
+## [X] 4.5 Get Coupon Player
     GET api/v2/couponPlayer/list
 ### Description:
     ใช้ ดึงข้อมูลคูปองของผู้เล่น โดยใช้ uniqueId
@@ -313,9 +310,9 @@
 ### Query parameters:
 | Field | Description | Optional |Default
 | --- | -------------|---|---|
-|uniqueId|uniqueId|Yes||
-|page|page|Yes|0|
-|limit|limit|Yes|10|
+|uniqueId|uniqueId ของผู้ใช้|Yes||
+|page|หน้าปัจจุบัน|Yes|0|
+|limit|จำนวนจำกัดหน้า|Yes|10|
 ### Returns:
 ```javascript
 {
@@ -359,7 +356,7 @@
 ### Query parameters:
 | Field | Description | Optional |Default
 | --- | -------------|---|---|
-|id|Coupon Player Id |Yes||
+|id|คูปองของผู้เล่น |Yes||
 ### Returns:
 ```javascript
 {
@@ -379,17 +376,3 @@
 }
 ```
 
-
-## [X] 6.6 Get Coupon Player
-    GET api/v2/couponPlayer/delete
-### Query parameters:
-| Field | Description | Optional |Default
-| --- | -------------|---|---|
-
-### Returns:
-```javascript
-{
-    "data": null,
-    "isSuccess": true
-}
-```
