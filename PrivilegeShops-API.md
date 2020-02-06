@@ -51,6 +51,27 @@ GET /api/v1/privilegeShops/list
 }
 ```
 
+### Data Dictionary PrivilegeShops:
+| Field| Type | Description | Default| 
+| --- | --- | -------------|-------|
+| _id | ObjectId |id ของรายการห้างนั้น|Auto|
+| created_at | Datetime |วันที่บันทึกข้อมูล|Auto|
+| expiredDateTime| Datetime |วันหมดอายุ||
+| filenameLogo1 | String |รูปภาพของบัตรรูปที่ 1 จากการอัพโหลด||
+| filenameLogo2 | String |รูปภาพของบัตรรูปที่ 2 จากการอัพโหลด||
+| isActive| Boolean |สถานะการใช้งาน||
+| isGoldenMinutes| Boolean |นาทีทอง||
+| isReachDateTime| Boolean |ใช้คำณวนวันหมดอายุ ถ้าเป็นจริง ส่วนเป็น False ถือว่าไม่หมดอายุ เมื่อดึงข้อมูล ||
+| order| Int |ลำดับ ||
+| privilegeDefaultId| ObjectId |ค่าของ privilegeDefault ||
+| privilegeShopDetails| Object |รายละเอียดของ privilegeShop ||
+| privilegeShopTitle| Object |ชื่อของ privilegeShop ||
+| shopId| ObjectId |ค่าของ shopId ||
+| startDateTime| Datetime |วันที่เริ่มใช้งาน ||
+| updated_at | Datetime |วันที่แก้ไขข้อมูล|Auto Update|
+
+
+
 ## [x] 3.2 PrivilegeShops detail
 GET /api/v1/privilegeShops/{id:string}
 
