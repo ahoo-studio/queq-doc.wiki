@@ -203,7 +203,7 @@
 | shopName|Object| ชื่อร้าน | "shopName" : {"eng":"","thai":"","chi1":"","chi2":""}|
 | shopTel|String| เบอร์ร้าน ||
 | shopUrl|Object| เว็บไซต์ร้าน ||
-| workingTime|Object| เว็บไซต์ร้าน ||
+| workingTime|Object| เวลาเปิดทำการ ||
 | updated_at | Datetime |วันที่แก้ไขข้อมูล|Auto Update|
 
 
