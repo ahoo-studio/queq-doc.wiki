@@ -166,9 +166,9 @@
 | newsType| Object |ชนิดข่าว||
 | order| Int |ลำดับการแสดงข้อมูล||
 | shop|Object |รายละเอียดร้านค้า||
-| shopId| String |ลำดับการแสดงข้อมูล||
+| shopId| String |Id ร้านค้า||
 | updated_at | Datetime |วันที่แก้ไขข้อมูล|Auto Update|
-| wildItemId| String |ลำดับการแสดงข้อมูล||
+| wildItemId| String |Id ไอเท็มป่า||
 
 ### Data Dictionary Mall Floor:
 | Field| Type | Description | Default| 
