@@ -261,7 +261,7 @@
     "isSuccess": true
 }
 ```
-### Data Dictionary Malls:
+### Data Dictionary Promotion:
     ข้อมูลแบบเดียวกับข้อ 2.1
 
 
@@ -334,5 +334,5 @@ GET /api/v2/promotion/byLocation?lat={lat}&long={long}
     "isSuccess": true
 }
 ```
-### Data Dictionary Mall Floor:
-    ข้อมูลแบบเดียวกับข้อ 1.1
+### Data Dictionary Promotion:
+    ข้อมูลแบบเดียวกับข้อ 2.1
