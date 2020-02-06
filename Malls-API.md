@@ -7,8 +7,8 @@
 ### Query parameters:
 | Field | Description | Optional | Default | Auth
 | --- | -------------|---|---| --- |
-| page |Current page of Malls list|Yes | 0 | Yes
-| limit |Maximum page of Malls list|Yes | 10 | Yes
+| page |หน้าปัจจุบัน|Yes | 0 | Yes
+| limit |จำกัดจำนวนต่อหน้า|Yes | 10 | Yes
 ### Returns:
 ```json
 {
