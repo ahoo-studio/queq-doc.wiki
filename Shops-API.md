@@ -68,8 +68,8 @@
 ### Data Dictionary Shop:
 | Field| Type | Description | Default| 
 | --- | --- | -------------|-------|
-| _id | ObjectId |id ของรายการชั้นในห้างนั้น|Auto|
-| created_at | Datetime |วันที่บันทึกข้อมูล|Auto|
+| _id | ObjectId |id ของรายการชั้นในห้างนั้น|Auto Create|
+| created_at | Datetime |วันที่บันทึกข้อมูล|Auto Create|
 | filenameLogo1 | String |รูปภาพของห้างรูปที่ 1 จากการอัพโหลด path https://{domain}/media/images/{filenameLogo1} และ https://{domain}/media/thumbnail/{filenameLogo1}||
 | isActive| Boolean |สถานะการแสดงข้อมูล|false|
 | isPromotionAvailable| Boolean |สถานะของร้านที่มีโปรโมชั่น|false|
