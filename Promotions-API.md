@@ -148,7 +148,7 @@
     "isSuccess": true
 }
 ```
-### Data Dictionary Malls:
+### Data Dictionary Promotion:
 | Field| Type | Description | Default| 
 | --- | --- | -------------|-------|
 | _id | ObjectId |id ของรายการห้างนั้น|Auto|
