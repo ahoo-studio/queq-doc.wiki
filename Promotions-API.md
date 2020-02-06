@@ -2,6 +2,8 @@
 
 ## [x] 2.1 Get data Promotion list
    GET /api/v2/promotion/list
+### Description:
+    ดึงข้อมูลรายการโปรโมชั่น
 ###### Query parameters:
 | Field | Description | Optional | Default | Auth
 | --- | -------------|---|---|---|
@@ -144,6 +146,40 @@
 }
 }
 ```
+### Data Dictionary Promotion:
+| Field| Type | Description | Default| 
+| --- | --- | -------------|-------|
+| _id | ObjectId |id ของรายการห้างนั้น|Auto|
+| created_at | Datetime |วันที่บันทึกข้อมูล|Auto|
+| filenameImage1| String |รูปภาพของโปรโมชั่นรูปที่ 1 จากการอัพโหลด ||
+| filenameImage2| String |รูปภาพของโปรโมชั่นรูปที่ 2 จากการอัพโหลด ||
+| isNearBy| Boolean |ค่า isNearBy ||
+| location| Location |ข้อมูลพิกัดที่ตั้งของโปรโมชั่น|false|
+| mainType| Array String |ค่า mainType|[]|
+| mallFloor| Object |ชั้นที่ห้างนั้นจัดโปรโมชั่น||
+| newsActive| Boolean |สถานะการแสดงข้อมูล|false|
+| newsDetail| Object |รายละเอียดของโปรโมชั่น แบ่งเป็น 4 ภาษา|"newsDetail": {"eng":"","thai":"","chi1":"","chi2":""}|
+| newsName| Object |ชื่อของโปรโมชั่น แบ่งเป็น 4 ภาษา|"newsName": {"eng":"","thai":"","chi1":"","chi2":""}|
+| newsType| Object |ชนิดของข่าว||
+| order| Int |ลำดับของข่าว|0|
+| shop| Object |ข้อมูลของร้านที่จัดโปรโมชั่น||
+| shopId| ObjectId |ไอดีของร้านที่จัดโปรโมชั่น||
+| updated_at | Datetime |วันที่แก้ไขข้อมูล|Auto Update|
+
+
+### Data Dictionary Mall Floor:
+| Field| Type | Description | Default| 
+| --- | --- | -------------|-------|
+| _id | ObjectId |id ของรายการชั้นในห้างนั้น|Auto|
+| created_at | Datetime |วันที่บันทึกข้อมูล|Auto|
+| mallFloorDetail| รายละเอียด แบ่งเป็น 4 ภาษา |"mallFloorDetail": {"eng":"","thai":"","chi1":"","chi2":""}||
+| mallFloorName| ชื่อชั้นของห้าง แบ่งเป็น 4 ภาษา |"mallFloorName": {"eng":"","thai":"","chi1":"","chi2":""}||
+| mallId| ไอดีของห้างที่ชั้นนั้นอยู่ ||
+| mapIndoorFloorData| ค่า mapIndoorFloorData ||
+| mapIndoorFloorKey| ค่า mapIndoorFloorKey ||
+| updated_at | Datetime |วันที่แก้ไขข้อมูล|Auto Update|
+
+
 
 
 ## [x] 2.2 Get data Promotion detail
