@@ -165,6 +165,7 @@
 | shop| Object |ข้อมูลของร้านที่จัดโปรโมชั่น||
 | shopId| ObjectId |ไอดีของร้านที่จัดโปรโมชั่น||
 | updated_at | Datetime |วันที่แก้ไขข้อมูล|Auto Update|
+| wildItemId| ObjectId |ไอดีของ wildItem||
 
 
 ### Data Dictionary Mall Floor:
@@ -179,11 +180,37 @@
 | mapIndoorFloorKey| ค่า mapIndoorFloorKey ||
 | updated_at | Datetime |วันที่แก้ไขข้อมูล|Auto Update|
 
-
+### Data Dictionary Shop:
+| Field| Type | Description | Default| 
+| --- | --- | -------------|-------|
+| _id | ObjectId |id ของรายการห้างนั้น|Auto|
+| address | Object String |ที่อยู่ของร้าน||
+| created_at | Datetime |วันที่บันทึกข้อมูล|Auto|
+| filenamelogo1| String |รูปภาพของร้านรูปที่ 1 จากการอัพโหลด ||
+| filenamelogo2| String |รูปภาพของร้านรูปที่ 2 จากการอัพโหลด ||
+| isActive| Boolean |สถานะการใช้งาน||
+| isPromotionAvailable |Boolean |ร้านไหนไม่มีข่าวมีสถานะเป็นเท็จ||
+| isSponser|Boolean |ค่า isSponser||
+| location| Location |ข้อมูลพิกัดที่ตั้งของร้าน|false|
+| mainTypes| Array String |ค่า mainTypes||
+| mallFloorId| ค่า id ของชั้น |ค่า mallFloorId||
+| mapReach |Int| ค่า mapReach ||
+| monsterRating|Int| ค่า monsterRating ||
+| order|Int|ลำดับ ||
+| shopAssertId|ObjectId| ค่าของ shopAssertId ||
+| shopCategoryId| ค่าของ shopCategoryId ||
+| shopDetail|Object| รายละเอียดของร้าน | "shopDetail" : {"eng":"","thai":"","chi1":"","chi2":""}|
+| shopName|Object| ชื่อร้าน | "shopName" : {"eng":"","thai":"","chi1":"","chi2":""}|
+| shopTel|String| เบอร์ร้าน ||
+| shopUrl|Object| เว็บไซต์ร้าน ||
+| workingTime|Object| เว็บไซต์ร้าน ||
+| updated_at | Datetime |วันที่แก้ไขข้อมูล|Auto Update|
 
 
 ## [x] 2.2 Get data Promotion detail
    GET /api/v2/promotion/{id:string}
+### Description:
+    ดึงข้อมูลรายการโปรโมชั่นโดยใช้ id
 ###### Query parameters:
 | Field | Description | Optional | Default | Auth
 | --- | -------------|---|---|---|
@@ -319,17 +346,19 @@
      }
 }
 ```
-
+### Data Dictionary Promotion:
+      รายละเอียดเหมือนข้อ 2.1
 ## 2.3 Promotion by location
-GET /api/v2/promotion/byLocation
+GET /api/v2/promotion/byLocation?lat={lat}&long={long}
+### Description:
+    ดึงข้อมูลรายการโปรโมชั่นโดยใช้ ละติจูด ลองจิจูด
 ### Url parameters:
 | Field | Description | Optional | Default | Auth
 | --- | -------------|---|---| --- |
 | page |Current page of Malls list|Yes | 0 | Yes
 | limit |Maximum page of Malls list|Yes | 10 | Yes
 |lat|latiude|No|No||
-|long|longitude|No|No||
-|floorIndex|floorIndex|No|No||
+|long|longitude|No|No|
 ### Returns:
 ```json
 {
@@ -473,3 +502,6 @@ GET /api/v2/promotion/byLocation
     }
  }
 ```
+
+### Data Dictionary Promotion:
+      รายละเอียดเหมือนข้อ 2.1
