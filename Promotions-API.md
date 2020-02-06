@@ -182,6 +182,33 @@
 | mapIndoorFloorKey| ค่า mapIndoorFloorKey ||
 | updated_at | Datetime |วันที่แก้ไขข้อมูล|Auto Update|
 
+### Data Dictionary Shop:
+| Field| Type | Description | Default| 
+| --- | --- | -------------|-------|
+| _id | ObjectId |id ของรายการชั้นในห้างนั้น|Auto|
+| created_at | Datetime |วันที่บันทึกข้อมูล|Auto|
+| filenameLogo1 | String |รูปภาพของห้างรูปที่ 1 จากการอัพโหลด path https://{domain}/media/images/{filenameLogo1} และ https://{domain}/media/thumbnail/{filenameLogo1}||
+| isActive| Boolean |สถานะการแสดงข้อมูล|false|
+| isPromotionAvailable| Boolean |สถานะของร้านที่มีโปรโมชั่น|false|
+| isSponser| Boolean |ร้านที่ได้รับการสนับสนุน|false|
+| location| Location |ข้อมูลพิกัดที่ตั้งของร้าน|false|
+| mainTypes| array String |ค่า MainType||
+| mallFloorId| ObjectId |id ของรายการชั้นในห้างนั้น|Auto|
+| mapReach| Int |ค่า mapReach||
+| monsterRating| Int |เรทติ้งที่มีมอนเตอร์เข้ามาในร้าน||
+| order| Int |ลำดับในการเรียง||
+| shopAssertId| ObjectId |id ของ shopAssert||
+| shopCategoryId|Array ObjectId |id ของ shopCategory||
+| shopDetail| Object |รายละเอียดร้านค้า|"shopDetail": {"eng":"","thai":"","chi1":"","chi2":""}|
+| shopName| ObjectId |ชื่อของร้านค้า|"shopName": {"eng":"","thai":"","chi1":"","chi2":""}|
+| shopTel| String ||เบอร์โทรร้าน|
+| shopUrl| ObjectId |เว็บไซต์ร้าน||
+| updated_at | Datetime |วันที่แก้ไขข้อมูล|Auto Update|
+| workingTime| Object |เวลาเปิดทำการ||
+
+
+
+
 ## [x] 2.2 Get Promotion Detail
     GET /api/v2/Promotion/{id : string}
 ### Description:
