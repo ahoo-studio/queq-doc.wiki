@@ -171,8 +171,8 @@
 ### Data Dictionary Malls:
 | Field| Type | Description | Default| 
 | --- | --- | -------------|-------|
-| _id | ObjectId |id ของรายการห้างนั้น|Auto|
-| created_at | Datetime |วันที่บันทึกข้อมูล|Auto|
+| _id | ObjectId |id ของรายการห้างนั้น|Auto Create|
+| created_at | Datetime |วันที่บันทึกข้อมูล|Auto Create|
 | filenameLogo1 | String |รูปภาพของห้างรูปที่ 1 จากการอัพโหลด path https://{domain}/media/images/{filenameLogo1} และ https://{domain}/media/thumbnail/{filenameLogo1}||
 | indoorDistanceFromInterest| Int |ระยะภายในใกล้ที่สุดจากความสนใจ||
 | indoorStartFloor| Int |ชั้นเริ่มต้นของห้าง|0|
