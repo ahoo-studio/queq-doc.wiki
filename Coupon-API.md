@@ -6,15 +6,15 @@
 ### Query parameters:
 | Field | Description | Optional |Default
 | --- | -------------|---|---|
-|lat |latitude|Yes|true|
-|long |longitude|Yes|true|
-|distance|distance|Yes|true|
+|lat |ค่าละติจูด|Yes|true|
+|long |ค่าลองจิจูด|Yes|true|
+|distance|ระยะทางที่ใกล้ที่สุด|Yes|true|
 |indoorKey|mapIndoorFloorKey|Yes||
-|mallId|mall Id|Yes||
-|partnerType|Partner Type|Yes||
-|isHighlight |isHighlight|Yes|true|
-|page|page|Yes|0|
-|limit|limit|Yes|10|
+|mallId|id ของห้างนั้น|Yes||
+|partnerType| ค่า Partner Type|Yes||
+|isHighlight |ไฮไลท์ ชนิดที่ต้องการ|Yes|true|
+|page|หน้าปัจจุบัน|Yes|0|
+|limit|จำกัดจำนวนต่อหน้า|Yes|10|
 ### Returns:
 ```javascript
 {
@@ -96,13 +96,12 @@
 | Field| Type | Description | Default| 
 | --- | --- | -------------|-------|
 | _id | ObjectId |id ของรายการห้างนั้น|Auto|
-| created_at | Datetime |วันที่บันทึกข้อมูล|Auto|
+| created_at | Datetime |วันที่บันทึกข้อมูล Gmt 0|Auto|
 | diamondInclude | Int |ค่า diamondInclude||
-| expireDate| DateTime |วันหมดอายุ ||
+| expireDate| DateTime |วันหมดอายุ Gmt 0 ||
 | isOutOfStock| Boolean |เป็นจริงต่อเมื่อ diamondInclude มากกว่า 0 IsReachDateTime คูปองยังไม่วันหมดอายุ และ คูปอง Item ยังมีอยู่||
 | isReachDateTime| Boolean |ใช้คำณวนวันหมดอายุ ถ้าเป็นจริง ส่วนเป็น False ถือว่าไม่หมดอายุ เมื่อดึงข้อมูล ||
-| itemAssertImageSlot1| String |รูปภาพของไอเท็มรูปที่ 1 จากการอัพโหลด ||
-| itemAssertImageSlot2 | String |รูปภาพของไอเท็มรูปที่ 2 จากการอัพโหลด ||
+| itemAssertImageSlot1| String |รูปภาพของไอเท็มรูปที่ 1 จากการอัพโหลด path https://{domain}/media/images/{itemAssertImageSlot1} และ https://{domain}/media/thumbnail/{itemAssertImageSlot1} ||
 | itemDetail| Object |รายละเอียดคำอธิบายของไอเท็ม |"itemDetail": {"eng":"","thai":"","chi1":"","chi2":""}|
 | itemName| Object |ชื่อของไอเท็ม |"itemName": {"eng":"","thai":"","chi1":"","chi2":""}|
 | nameReport | String |คำย่อของไอเท็ม ||
