@@ -173,7 +173,7 @@
 | --- | --- | -------------|-------|
 | _id | ObjectId |id ของรายการห้างนั้น|Auto|
 | created_at | Datetime |วันที่บันทึกข้อมูล|Auto|
-| filenameLogo1 | String |รูปภาพของห้างรูปที่ 1 จากการอัพโหลด โดยดึง||
+| filenameLogo1 | String |รูปภาพของห้างรูปที่ 1 จากการอัพโหลด||
 | filenameLogo2 | String |รูปภาพของห้างรูปที่ 2 จากการอัพโหลด||
 | indoorDistanceFromInterest| Int |ระยะภายในใกล้ที่สุดจากความสนใจ||
 | indoorStartFloor| Int |ชั้นเริ่มต้นของห้าง|0|
