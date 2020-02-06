@@ -121,8 +121,8 @@
 ### Query parameters:
 | Field | Description | Optional |Default
 | --- | -------------|---|---|
-|id |Id Item|No||
-|uniqueId|uniqueId|Yes||
+|id |Id ของคูปอง |No||
+|uniqueId|uniqueId ของผู้ใช้|Yes||
 ### Returns:
 ```javascript
 {
@@ -211,8 +211,7 @@
 | isActive| Boolean |สถานะการใช้งาน||
 | isOutOfStock| Boolean |เป็นจริงต่อเมื่อ diamondInclude มากกว่า 0 IsReachDateTime คูปองยังไม่วันหมดอายุ และ คูปอง Item ยังมีอยู่||
 | isReachDateTime| Boolean |ใช้คำณวนวันหมดอายุ ถ้าเป็นจริง ส่วนเป็น False ถือว่าไม่หมดอายุ เมื่อดึงข้อมูล ||
-| itemAssertImageSlot1| String |รูปภาพของไอเท็มรูปที่ 1 จากการอัพโหลด ||
-| itemAssertImageSlot2 | String |รูปภาพของไอเท็มรูปที่ 2 จากการอัพโหลด ||
+| itemAssertImageSlot1| String |รูปภาพของไอเท็มรูปที่ 1 จากการอัพโหลด path https://{domain}/media/images/{itemAssertImageSlot1} และ https://{domain}/media/thumbnail/{itemAssertImageSlot1} ||
 | itemDetail| Object |รายละเอียดคำอธิบายของไอเท็ม |"itemDetail": {"eng":"","thai":"","chi1":"","chi2":""}|
 | itemName| Object |ชื่อของไอเท็ม |"itemName": {"eng":"","thai":"","chi1":"","chi2":""}|
 | itemOrder| Int |ลำดับไอเท็ม ||
@@ -298,7 +297,7 @@
 }
 ```
 ### Data Dictionary Coupon Player:
-     ข้อมูลแบบเดียวกับข้อ 6.2
+     ข้อมูลแบบเดียวกับข้อ 4.2
 
 
 ## [X] 4.5 Get Coupon Player
@@ -349,6 +348,9 @@
     "isSuccess": true
 }
 ```
+### Data Dictionary Coupon Player:
+     ข้อมูลแบบเดียวกับข้อ 4.2
+
 
 ## [X] 6.5 Get Coupon Player
     GET api/v2/couponPlayer/detail
@@ -374,4 +376,7 @@
     "isSuccess": true
 }
 ```
+### Data Dictionary Coupon Player:
+     ข้อมูลแบบเดียวกับข้อ 4.2
+
 
