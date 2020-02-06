@@ -179,7 +179,7 @@
 | mapIndoorFloorKey| ค่า mapIndoorFloorKey ||
 | updated_at | Datetime |วันที่แก้ไขข้อมูล|Auto Update|
 
-## [x] 1.2 Get Promotion Detail
+## [x] 2.2 Get Promotion Detail
     GET /api/v2/Promotion/{id : string}
 ### Description:
     ดึงรายละเอียดของห้างนั้นโดยใช้ id
@@ -235,7 +235,7 @@
     ข้อมูลแบบเดียวกับข้อ 2.1
 
 
-## 1.3 Get Promotion list by location
+## 2.3 Get Promotion list by location
 GET /api/v2/promotion/byLocation?lat={lat}&long={long}
 ### Description:
     ดึงข้อมูลร้านโดยใช้พิกัดละติจูดลองจิจูด
