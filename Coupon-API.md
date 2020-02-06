@@ -95,8 +95,8 @@
 ### Data Dictionary Item:
 | Field| Type | Description | Default| 
 | --- | --- | -------------|-------|
-| _id | ObjectId |id ของรายการห้างนั้น|Auto|
-| created_at | Datetime |วันที่บันทึกข้อมูล Gmt 0|Auto|
+| _id | ObjectId |id ของรายการห้างนั้น|Auto Create|
+| created_at | Datetime |วันที่บันทึกข้อมูล Gmt 0|Auto Create|
 | diamondInclude | Int |ค่า diamondInclude||
 | expireDate| DateTime |วันหมดอายุ Gmt 0 ||
 | isOutOfStock| Boolean |เป็นจริงต่อเมื่อ diamondInclude มากกว่า 0 IsReachDateTime คูปองยังไม่วันหมดอายุ และ คูปอง Item ยังมีอยู่||
