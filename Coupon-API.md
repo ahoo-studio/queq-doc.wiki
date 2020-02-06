@@ -1,6 +1,8 @@
 # 6. Coupon
 ## [X] 6.1 Get coupon
     GET /api/v2/coupon/list
+### Description:
+    ดึงข้อมูลรายการคูปอง
 ### Query parameters:
 | Field | Description | Optional |Default
 | --- | -------------|---|---|
@@ -90,9 +92,36 @@
     "isSuccess": true
 }
 ```
+### Data Dictionary Item:
+| Field| Type | Description | Default| 
+| --- | --- | -------------|-------|
+| _id | ObjectId |id ของรายการห้างนั้น|Auto|
+| created_at | Datetime |วันที่บันทึกข้อมูล|Auto|
+| diamondInclude | Int |ค่า diamondInclude||
+| expireDate| DateTime |วันหมดอายุ ||
+| isOutOfStock| Boolean |เป็นจริงต่อเมื่อ diamondInclude มากกว่า 0 IsReachDateTime คูปองยังไม่วันหมดอายุ และ คูปอง Item ยังมีอยู่||
+| isReachDateTime| Boolean |ใช้คำณวนวันหมดอายุ ถ้าเป็นจริง ส่วนเป็น False ถือว่าไม่หมดอายุ เมื่อดึงข้อมูล ||
+| itemAssertImageSlot1| String |รูปภาพของไอเท็มรูปที่ 1 จากการอัพโหลด ||
+| itemAssertImageSlot2 | String |รูปภาพของไอเท็มรูปที่ 2 จากการอัพโหลด ||
+| itemDetail| Object |รายละเอียดคำอธิบายของไอเท็ม |"itemDetail": {"eng":"","thai":"","chi1":"","chi2":""}|
+| itemName| Object |ชื่อของไอเท็ม |"itemName": {"eng":"","thai":"","chi1":"","chi2":""}|
+| nameReport | String |คำย่อของไอเท็ม ||
+| shop | Object |ข้อมูลของห้างที่ไอเท็มนั้นจัดรายการอยู่ ||
+| updated_at | Datetime |วันที่แก้ไขข้อมูล|Auto Update|
+
+### Data Dictionary Shop:
+| Field| Type | Description | Default| 
+| --- | --- | -------------|-------|
+| shopName| Object |ชื่อของห้างนั้น |"shopName": {"eng":"","thai":"","chi1":"","chi2":""}|
+
+### Path File Image
+    http://queq.inmall.asia/media/images/
+
 
 ## [X] 6.2 Get coupon detail
-    GET /api/v2/coupon/detail
+    GET /api/v2/coupon/detail?id={id}&uniqueId={uniqueId}
+### Description:
+    ดึงข้อมูลรายการคูปอง โดยใช้ id และ uniqueId 
 ### Query parameters:
 | Field | Description | Optional |Default
 | --- | -------------|---|---|
@@ -176,9 +205,47 @@
      }
 }
 ```
+### Data Dictionary Item:
+| Field| Type | Description | Default| 
+| --- | --- | -------------|-------|
+| _id | ObjectId |id ของรายการห้างนั้น|Auto|
+| created_at | Datetime |วันที่บันทึกข้อมูล|Auto|
+| diamondInclude | Int |ค่า diamondInclude||
+| expireDate| DateTime |วันหมดอายุ ||
+| isActive| Boolean |สถานะการใช้งาน||
+| isOutOfStock| Boolean |เป็นจริงต่อเมื่อ diamondInclude มากกว่า 0 IsReachDateTime คูปองยังไม่วันหมดอายุ และ คูปอง Item ยังมีอยู่||
+| isReachDateTime| Boolean |ใช้คำณวนวันหมดอายุ ถ้าเป็นจริง ส่วนเป็น False ถือว่าไม่หมดอายุ เมื่อดึงข้อมูล ||
+| itemAssertImageSlot1| String |รูปภาพของไอเท็มรูปที่ 1 จากการอัพโหลด ||
+| itemAssertImageSlot2 | String |รูปภาพของไอเท็มรูปที่ 2 จากการอัพโหลด ||
+| itemDetail| Object |รายละเอียดคำอธิบายของไอเท็ม |"itemDetail": {"eng":"","thai":"","chi1":"","chi2":""}|
+| itemName| Object |ชื่อของไอเท็ม |"itemName": {"eng":"","thai":"","chi1":"","chi2":""}|
+| itemOrder| Int |ลำดับไอเท็ม ||
+| itemStoreDetail| Object |รายละเอียดการเก็บไอเท็ม |"itemStoreDetail" : {"eng":"","thai":"","chi1":"","chi2":""}|
+| itemStoreName| Object |ชื่อที่เก็บไอเท็ม |"itemStoeName" : {"eng":"","thai":"","chi1":"","chi2":""}|
+| mainTab| Array String |ค่า mainTab ||
+| nameReport | String |คำย่อของไอเท็ม ||
+| partnerTypeId| Array id|ค่า partnerTypeId ||
+| shop | Object |ข้อมูลของร้านในห้างที่ไอเท็มนั้นจัดรายการอยู่ เลือกไว้โชว์หน้าแรก โดยตั้งค่า set ใน backend ||
+| shops | Array Object |ข้อมูลลำดับร้านในห้าง ||
+| updated_at | Datetime |วันที่แก้ไขข้อมูล|Auto Update|
+
+### Data Dictionary Coupon Player:
+| Field| Type | Description | Default| 
+| --- | --- | -------------|-------|
+| _id | ObjectId |id ของรายการห้างนั้น|Auto|
+| createAt | Datetime |วันที่บันทึกข้อมูล|Auto|
+| couponGiftId| string |ค่า couponGiftId ได้จากคีย์ใน itemDetailEffect||
+| couponPassword| string |ค่า couponPassword ได้จาก ค่าของ couponItem||
+| couponDatetime1| Datetime |วันที่ผู้ใช้สร้างคูปอง|Auto|
+| couponDatetime2| Datetime |วันที่ผู้ใช้ Redeem คูปอง|Auto|
+| itemId| ObjectId |ไอเท็มที่ผู้ใช้เลือกมาสร้างคูปอง|Auto|
+| uniqueId| string |ค่า uniqueId ของผู้เล่น ||
+| isActive| Boolean |สถานะการใช้งาน||
 
 ## [X] 6.3 Get coupon 
     POST api/v2/coupon/getCoupon
+### Description:
+    ใช้สร้างคูปองของผู้เล่น โดยใช้ id และ uniqueId 
 ### Body parameters:
 | Field | Description | Optional |Default
 | --- | -------------|---|---|
@@ -202,11 +269,15 @@
     "isSuccess": true
 }
 ```
-
+### Data Dictionary Coupon Player:
+     ข้อมูลแบบเดียวกับข้อ 6.2
 
 
 ## [X] 6.4 Get coupon 
     POST api/v2/coupon/redeem
+### Description:
+    ใช้ Redeem คูปองของผู้เล่น โดยใช้ id ItemPlayer
+
 ### Body parameters:
 | Field | Description | Optional |Default
 | --- | -------------|---|---|
@@ -230,9 +301,15 @@
     "isSuccess": true
 }
 ```
+### Data Dictionary Coupon Player:
+     ข้อมูลแบบเดียวกับข้อ 6.2
+
 
 ## [X] 6.5 Get Coupon Player
     GET api/v2/couponPlayer/list
+### Description:
+    ใช้ ดึงข้อมูลคูปองของผู้เล่น โดยใช้ uniqueId
+
 ### Query parameters:
 | Field | Description | Optional |Default
 | --- | -------------|---|---|
