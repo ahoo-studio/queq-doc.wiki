@@ -151,8 +151,8 @@
 ### Data Dictionary Promotion:
 | Field| Type | Description | Default| 
 | --- | --- | -------------|-------|
-| _id | ObjectId |id ของรายการห้างนั้น|Auto|
-| created_at | Datetime |วันที่บันทึกข้อมูล|Auto|
+| _id | ObjectId |id ของรายการห้างนั้น|Auto Create|
+| created_at | Datetime |วันที่บันทึกข้อมูล|Auto Create|
 | filenameLogo1 | String |รูปภาพของห้างรูปที่ 1 จากการอัพโหลด path https://{domain}/media/images/{filenameLogo1} และ https://{domain}/media/thumbnail/{filenameLogo1}||
 | isHighlight| Int |ระยะภายในใกล้ที่สุดจากความสนใจ||
 | isNearBy| Int |ชั้นเริ่มต้นของห้าง|0|
@@ -173,8 +173,8 @@
 ### Data Dictionary Mall Floor:
 | Field| Type | Description | Default| 
 | --- | --- | -------------|-------|
-| _id | ObjectId |id ของรายการชั้นในห้างนั้น|Auto|
-| created_at | Datetime |วันที่บันทึกข้อมูล|Auto|
+| _id | ObjectId |id ของรายการชั้นในห้างนั้น|Auto Create|
+| created_at | Datetime |วันที่บันทึกข้อมูล|Auto Create|
 | mallFloorDetail| รายละเอียด แบ่งเป็น 4 ภาษา |"mallFloorDetail": {"eng":"","thai":"","chi1":"","chi2":""}||
 | mallFloorName| ชื่อชั้นของห้าง แบ่งเป็น 4 ภาษา |"mallFloorName": {"eng":"","thai":"","chi1":"","chi2":""}||
 | mallId| ไอดีของห้างที่ชั้นนั้นอยู่ ||
@@ -185,8 +185,8 @@
 ### Data Dictionary Shop:
 | Field| Type | Description | Default| 
 | --- | --- | -------------|-------|
-| _id | ObjectId |id ของรายการชั้นในห้างนั้น|Auto|
-| created_at | Datetime |วันที่บันทึกข้อมูล|Auto|
+| _id | ObjectId |id ของรายการชั้นในห้างนั้น|Auto Create|
+| created_at | Datetime |วันที่บันทึกข้อมูล|Auto Create|
 | filenameLogo1 | String |รูปภาพของห้างรูปที่ 1 จากการอัพโหลด path https://{domain}/media/images/{filenameLogo1} และ https://{domain}/media/thumbnail/{filenameLogo1}||
 | isActive| Boolean |สถานะการแสดงข้อมูล|false|
 | isPromotionAvailable| Boolean |สถานะของร้านที่มีโปรโมชั่น|false|
