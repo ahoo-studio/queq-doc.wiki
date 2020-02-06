@@ -1,7 +1,8 @@
 # 3.PrivilegeShops
 ## [x] 3.1 PrivilegeShops List
 GET /api/v1/privilegeShops/list
-
+### Description:
+    ดึงข้อมูลรายการ privilegeShops
 ### Query parameters:
 | Field | Description | Optional |Default
 | --- | -------------|---|---|
@@ -74,7 +75,8 @@ GET /api/v1/privilegeShops/list
 
 ## [x] 3.2 PrivilegeShops detail
 GET /api/v1/privilegeShops/{id:string}
-
+### Description:
+    ดึงข้อมูล privilegeShops โดยใช้ id
 ### Returns:
 ```json
 {
@@ -107,8 +109,13 @@ GET /api/v1/privilegeShops/{id:string}
   }
 }
 ```
+### Data Dictionary PrivilegeShops:
+    ข้อมูลเหมือนข้อ 3.1
+
 ## [x] 3.3 PrivilegeShops by Location
 GET /api/v1/privilegeShops/byLocation
+### Description:
+    ดึงข้อมูล privilegeShops โดย ส่งค่า ละติจูดลองจิจูด
 ### Url parameters:
 | Field | Description | Optional | Default | Auth
 | --- | -------------|---|---| --- |
@@ -116,7 +123,6 @@ GET /api/v1/privilegeShops/byLocation
 |limit |Maximum page of Malls list|Yes | 10 | Yes
 |lat|lattiude|No|No||
 |long|longitude|No|No||
-|floorIndex|floorIndex|yes|No||
 ### Returns:
 ```json
 {
@@ -157,3 +163,7 @@ GET /api/v1/privilegeShops/byLocation
          }
 }
 ```
+
+
+### Data Dictionary PrivilegeShops:
+    ข้อมูลเหมือนข้อ 3.1
