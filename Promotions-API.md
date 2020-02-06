@@ -205,9 +205,10 @@
 | shopUrl| ObjectId |เว็บไซต์ร้าน||
 | updated_at | Datetime |วันที่แก้ไขข้อมูล|Auto Update|
 | workingTime| Object |เวลาเปิดทำการ||
-
-
-
+### Data Dictionary Location:
+| Field| Type | Description | Default| 
+| --- | --- | -------------|-------|
+| coordinates| ค่า coordinates ค่าแรกเป็น Longitude และค่าสุดท้ายเป็น Lattitude มี Type เป็น Point เสมอ ||
 
 ## [x] 2.2 Get Promotion Detail
     GET /api/v2/Promotion/{id : string}
