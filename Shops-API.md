@@ -1,6 +1,8 @@
 # 4.Shops
 ## [x] 4.1 Get data shops Detail
     GET /api/v2/shop/{id:string}
+### Description:
+    แสดงแดงรายละเอียดของร้านค้าโดยใช้ id ดึงข้อมูล
 ### Returns:
 ```json
 {
