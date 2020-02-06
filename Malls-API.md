@@ -2,6 +2,8 @@
 
 ## [x] 1.1 Get malls list
     GET /api/v2/mall/list
+### Description:
+    ดึงข้อมูลรายการห้างแบบเป็นกลุ่มที่มีสถานะ Active
 ### Query parameters:
 | Field | Description | Optional | Default | Auth
 | --- | -------------|---|---| --- |
@@ -12,7 +14,7 @@
 {
     "data": {
         "malls": [
-{
+          {
                 "_id": "5bcfe5c5f9cec52a70002e32",
                 "created_at": "2018-10-23T17:51:51Z",
                 "filenameLogo1": "5c25dab007cad.png",
@@ -166,8 +168,46 @@
     "isSuccess": true
 }
 ```
+### Data Dictionary Malls:
+| Field| Type | Description | Default| 
+| --- | --- | -------------|-------|
+| _id | ObjectId |id ของรายการห้างนั้น|Auto|
+| created_at | Datetime |วันที่บันทึกข้อมูล|Auto|
+| filenameLogo1 | String |รูปภาพของห้างรูปที่ 1 จากการอัพโหลด||
+| filenameLogo2 | String |รูปภาพของห้างรูปที่ 2 จากการอัพโหลด||
+| indoorDistanceFromInterest| Int |ระยะภายในใกล้ที่สุดจากความสนใจ||
+| indoorStartFloor| Int |ชั้นเริ่มต้นของห้าง|0|
+| isActive| Boolean |สถานะการแสดงข้อมูล|false|
+| isFixedBugFloor| Boolean |สถานะการฟิกซ์บักชั้น|false|
+| isSponser| Boolean |สถานะการมีสปอนเซอร์|false|
+| location| Location |ข้อมูลพิกัดที่ตั้งของห้าง|false|
+| mallAddress| Object |ที่อยู่ของห้าง แบ่งเป็น 4 ภาษา|"mallAddress": {"eng":"","thai":"","chi1":"","chi2":""}|
+| mallDetail| Object |รายละเอียดของห้าง แบ่งเป็น 4 ภาษา|"mallDetail": {"eng":"","thai":"","chi1":"","chi2":""}|
+| mallFloors| Array Object |ชั้นของห้างนั้น เรียงลำดับตาม mallFloors mapIndoorFloorData|"mallFloors":[]|
+| mallName| Object |ชื่อของห้าง แบ่งเป็น 4 ภาษา|"mallName": {"eng":"","thai":"","chi1":"","chi2":""}|
+| mapIndoorId| String |ค่า mapIndoorId||
+| order| String |ลำดับการแสดงข้อมูล||
+| updated_at | Datetime |วันที่แก้ไขข้อมูล|Auto Update|
+### Data Dictionary Mall Floor:
+| Field| Type | Description | Default| 
+| --- | --- | -------------|-------|
+| _id | ObjectId |id ของรายการชั้นในห้างนั้น|Auto|
+| created_at | Datetime |วันที่บันทึกข้อมูล|Auto|
+| mallFloorDetail| รายละเอียด แบ่งเป็น 4 ภาษา |"mallFloorDetail": {"eng":"","thai":"","chi1":"","chi2":""}||
+| mallFloorName| ชื่อชั้นของห้าง แบ่งเป็น 4 ภาษา |"mallFloorName": {"eng":"","thai":"","chi1":"","chi2":""}||
+| mallId| ไอดีของห้างที่ชั้นนั้นอยู่ ||
+| mapIndoorFloorData| ค่า mapIndoorFloorData ||
+| mapIndoorFloorKey| ค่า mapIndoorFloorKey ||
+| updated_at | Datetime |วันที่แก้ไขข้อมูล|Auto Update|
+### Data Dictionary Location:
+| Field| Type | Description | Default| 
+| --- | --- | -------------|-------|
+| coordinates| ค่า coordinates ค่าแรกเป็น Longitude และค่าสุดท้ายเป็น Lattitude ||
+
 ## [x] 1.2 Get mall Detail
     GET /api/v2/mall/{mallId : string}
+### Description:
+    ดึงรายละเอียดของห้างนั้นโดยใช้ Malld
 ### Url parameters:
 | Field | Description | Optional | Default | Auth
 | --- | -------------|---|---| --- |
@@ -321,10 +361,13 @@
     "isSuccess": true
 }
 ```
-
+### Data Dictionary Malls:
+    ข้อมูลแบบเดียวกับข้อ 1.1
 
 ## [x] 1.3 Get malls floor list
      GET /api/v2/mall/floor/list/{mallId : string}
+### Description:
+    ดึงข้อมูลห้างนั้นโดยใช้ id ห้างนั้น
 ### Query parameters:
 | Field | Description | Optional | Default | Auth
 | --- | -------------|---|---| --- |
@@ -407,9 +450,13 @@
     "isSuccess": true
 }
 ```
+### Data Dictionary Mall Floor:
+    ข้อมูลแบบเดียวกับข้อ 1.1
 
 ## 1.4 Mall Floor list by location
-GET /api/v2/mall/floor/byLocation
+GET /api/v2/mall/floor/byLocation?lat={lat}&long={long}
+### Description:
+    ดึงข้อมูลห้างนั้นโดยใช้พิกัดละติจูดลองจิจูด
 ### Url parameters:
 | Field | Description | Optional | Default | Auth
 | --- | -------------|---|---| --- |
@@ -496,3 +543,5 @@ GET /api/v2/mall/floor/byLocation
     "isSuccess": true
 }
 ```
+### Data Dictionary Mall Floor:
+    ข้อมูลแบบเดียวกับข้อ 1.1
