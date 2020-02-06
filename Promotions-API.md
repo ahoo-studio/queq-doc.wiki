@@ -154,19 +154,22 @@
 | _id | ObjectId |id ของรายการห้างนั้น|Auto|
 | created_at | Datetime |วันที่บันทึกข้อมูล|Auto|
 | filenameLogo1 | String |รูปภาพของห้างรูปที่ 1 จากการอัพโหลด path https://{domain}/media/images/{filenameLogo1} และ https://{domain}/media/thumbnail/{filenameLogo1}||
-| indoorDistanceFromInterest| Int |ระยะภายในใกล้ที่สุดจากความสนใจ||
-| indoorStartFloor| Int |ชั้นเริ่มต้นของห้าง|0|
+| isHighlight| Int |ระยะภายในใกล้ที่สุดจากความสนใจ||
+| isNearBy| Int |ชั้นเริ่มต้นของห้าง|0|
 | isActive| Boolean |สถานะการแสดงข้อมูล|false|
-| isFixedBugFloor| Boolean |สถานะการฟิกซ์บักชั้น|false|
-| isSponser| Boolean |สถานะการมีสปอนเซอร์|false|
+| isReachDateTime| Boolean |ใช้คำณวนวันหมดอายุ ถ้าเป็นจริง ส่วนเป็น False ถือว่าไม่หมดอายุ เมื่อดึงข้อมูล|false|
 | location| Location |ข้อมูลพิกัดที่ตั้งของห้าง|false|
-| mallAddress| Object |ที่อยู่ของห้าง แบ่งเป็น 4 ภาษา|"mallAddress": {"eng":"","thai":"","chi1":"","chi2":""}|
-| mallDetail| Object |รายละเอียดของห้าง แบ่งเป็น 4 ภาษา|"mallDetail": {"eng":"","thai":"","chi1":"","chi2":""}|
-| mallFloors| Array Object |ชั้นของห้างนั้น เรียงลำดับตาม mallFloors mapIndoorFloorData|"mallFloors":[]|
-| mallName| Object |ชื่อของห้าง แบ่งเป็น 4 ภาษา|"mallName": {"eng":"","thai":"","chi1":"","chi2":""}|
-| mapIndoorId| String |ค่า mapIndoorId||
+| mainTypes| Object |ที่อยู่ของห้าง แบ่งเป็น 4 ภาษา|"mallAddress": {"eng":"","thai":"","chi1":"","chi2":""}|
+| newsActive| Array Object |ชั้นของห้างนั้น เรียงลำดับตาม mallFloors mapIndoorFloorData|"mallFloors":[]|
+| newsDetail| Object |ชื่อของห้าง แบ่งเป็น 4 ภาษา|"mallName": {"eng":"","thai":"","chi1":"","chi2":""}|
+| newsName| String |ค่า mapIndoorId||
+| newsType| String |ลำดับการแสดงข้อมูล||
 | order| String |ลำดับการแสดงข้อมูล||
+| shop| String |ลำดับการแสดงข้อมูล||
+| shopId| String |ลำดับการแสดงข้อมูล||
 | updated_at | Datetime |วันที่แก้ไขข้อมูล|Auto Update|
+| wildItemId| String |ลำดับการแสดงข้อมูล||
+
 ### Data Dictionary Mall Floor:
 | Field| Type | Description | Default| 
 | --- | --- | -------------|-------|
