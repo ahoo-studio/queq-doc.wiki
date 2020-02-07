@@ -352,7 +352,7 @@
      ข้อมูลแบบเดียวกับข้อ 4.2
 
 
-## [X] 6.5 Get Coupon Player
+## [X] 4.5 Get Coupon Player
     GET api/v2/couponPlayer/detail
 ### Query parameters:
 | Field | Description | Optional |Default
