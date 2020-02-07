@@ -276,7 +276,7 @@
 ### Body parameters:
 | Field | Description | Optional |Default
 | --- | -------------|---|---|
-|id |Id Item Player|No||
+|id |ไอดีคูปองของผู้ใช้ที่ต้องการ Redeem |No||
 ### Returns:
 ```javascript
 {
