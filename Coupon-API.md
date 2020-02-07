@@ -95,7 +95,7 @@
 ### Data Dictionary Item:
 | Field| Type | Description | Default| 
 | --- | --- | -------------|-------|
-| _id | ObjectId |id ของรายการห้างนั้น|Auto Create|
+| _id | ObjectId |id ของรายการคูปองนั้น|Auto Create|
 | created_at | Datetime |วันที่บันทึกข้อมูล Gmt 0|Auto Create|
 | diamondInclude | Int |ค่า diamondInclude||
 | expireDate| DateTime |วันหมดอายุ Gmt 0 ||
@@ -121,7 +121,7 @@
 ### Query parameters:
 | Field | Description | Optional |Default
 | --- | -------------|---|---|
-|id |Id ของคูปอง |No||
+|id |id ของคูปอง |No||
 |uniqueId|uniqueId ของผู้ใช้|Yes||
 ### Returns:
 ```javascript
@@ -244,7 +244,7 @@
 ### Body parameters:
 | Field | Description | Optional |Default
 | --- | -------------|---|---|
-|id |Id Item |No||
+|id |_id คูปอง จาก api ข้อ 4.1 |No||
 |uniqueId|uniqueId ของผู้ใช้|No||
 ### Returns:
 ```javascript
@@ -271,7 +271,7 @@
 ## [X] 4.4 Redeem coupon 
     POST api/v2/coupon/redeem
 ### Description:
-    ใช้ Redeem คูปองของผู้เล่น โดยใช้ id ItemPlayer เมื่อทำการส่งระบบจะ update couponDatetime2 ลงในข้อมูลของผู้ใช้
+    ใช้ Redeem คูปองของผู้เล่น โดยใช้ id CouponPlayer เมื่อทำการส่งระบบจะ update couponDatetime2 ลงในข้อมูลของผู้ใช้
 
 ### Body parameters:
 | Field | Description | Optional |Default
