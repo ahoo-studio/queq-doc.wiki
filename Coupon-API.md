@@ -229,8 +229,8 @@
 | --- | --- | -------------|-------|
 | _id | ObjectId |id ของรายการห้างนั้น|Auto Create|
 | createAt | Datetime |วันที่บันทึกข้อมูล|Auto Create|
-| couponGiftId| string |ค่า couponGiftId ได้จากคีย์ใน itemDetailEffect||
-| couponPassword| string |ค่า couponPassword ได้จาก ค่าของ couponItem||
+| couponGiftId| string |ค่า couponGiftId ได้จากคีย์ใน code ใน  couponIem  ||
+| couponPassword| string |ค่า couponPassword ได้จาก ค่าของ itemDetailEffect Json SHOP_CODE||
 | couponDatetime1| Datetime |วันที่ผู้ใช้สร้างคูปอง|Auto Update|
 | couponDatetime2| Datetime |วันที่ผู้ใช้ Redeem คูปอง|Auto Update|
 | itemId| ObjectId |ไอเท็มที่ผู้ใช้เลือกมาสร้างคูปอง|Auto|
