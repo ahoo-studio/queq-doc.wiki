@@ -204,7 +204,7 @@
 ### Data Dictionary Item:
 | Field| Type | Description | Default| 
 | --- | --- | -------------|-------|
-| _id | ObjectId |id ของรายการห้างนั้น|Auto|
+| _id | ObjectId |id ของรายการคูปอง|Auto|
 | created_at | Datetime |วันที่บันทึกข้อมูล|Auto|
 | diamondInclude | Int |ค่า diamondInclude||
 | expireDate| DateTime |วันหมดอายุ ||
@@ -276,7 +276,7 @@
 ### Body parameters:
 | Field | Description | Optional |Default
 | --- | -------------|---|---|
-|id |ไอดีคูปองของผู้ใช้ที่ต้องการ Redeem |No||
+|id |ไอดีคูปองของผู้ใช้ที่ต้องการ Redeem จากการ getCoupon |No||
 ### Returns:
 ```javascript
 {
