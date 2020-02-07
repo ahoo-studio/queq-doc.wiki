@@ -271,7 +271,7 @@
 ## [X] 4.4 Redeem coupon 
     POST api/v2/coupon/redeem
 ### Description:
-    ใช้ Redeem คูปองของผู้เล่น โดยใช้ id ItemPlayer
+    ใช้ Redeem คูปองของผู้เล่น โดยใช้ id ItemPlayer เมื่อทำการส่งระบบจะ update couponDatetime1 ลงในฟิลด์นั้น
 
 ### Body parameters:
 | Field | Description | Optional |Default
