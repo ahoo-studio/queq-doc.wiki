@@ -227,7 +227,7 @@
 ### Data Dictionary Coupon Player:
 | Field| Type | Description | Default| 
 | --- | --- | -------------|-------|
-| _id | ObjectId |id ของรายการห้างนั้น|Auto Create|
+| _id | ObjectId |id ของรายการคูปองผู้เล่นนั้น|Auto Create|
 | createAt | Datetime |วันที่บันทึกข้อมูล|Auto Create|
 | couponGiftId| string |ค่า couponGiftId ได้จากคีย์ใน code ใน  couponIem  ||
 | couponPassword| string |ค่า couponPassword ได้จาก ค่าของ itemDetailEffect Json SHOP_CODE||
